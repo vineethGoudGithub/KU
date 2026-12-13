@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Full%20Stack%20Development_%20!.html"
+    }
+  ]
+}
